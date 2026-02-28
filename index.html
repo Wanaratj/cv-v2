@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Wanarat Juraphanthong - Curriculum Vitae</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-light: #60a5fa;
+            --secondary: #0f172a;
+            --text-main: #334155;
+            --text-light: #64748b;
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --border: #e2e8f0;
+            --accent: #3b82f6;
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Sans Thai', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: var(--bg-card);
+            padding: 50px 60px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            border-radius: 12px;
+        }
+
+        header {
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .header-main h1 {
+            color: var(--secondary);
+            font-size: 2.5rem;
+            margin: 0 0 10px 0;
+            font-weight: 700;
+        }
+
+        .header-main h2 {
+            color: var(--primary);
+            font-size: 1.25rem;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        .contact-info {
+            text-align: right;
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .contact-info p {
+            margin: 5px 0;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h3 {
+            color: var(--secondary);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        h3::before {
+            content: '';
+            display: inline-block;
+            width: 24px;
+            height: 4px;
+            background-color: var(--accent);
+            margin-right: 12px;
+            border-radius: 2px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .card {
+            background: #f1f5f9;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-light);
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+        }
+
+        .card h4 {
+            color: var(--secondary);
+            margin: 0 0 10px 0;
+            font-size: 1.1rem;
+        }
+
+        .card p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .education-item, .exp-item {
+            margin-bottom: 20px;
+        }
+
+        .timeline-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .timeline-title {
+            font-weight: 600;
+            color: var(--secondary);
+            font-size: 1.1rem;
+        }
+
+        .timeline-date {
+            color: var(--accent);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .timeline-subtitle {
+            font-weight: 500;
+            color: var(--text-main);
+            margin-bottom: 5px;
+        }
+
+        .timeline-desc {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-top: 10px;
+            color: var(--text-light);
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+
+        .tag {
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background-color: var(--bg-body);
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        .summary-text {
+            font-size: 1.05rem;
+            color: var(--text-main);
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 0;
+                padding: 30px 20px;
+                border-radius: 0;
+            }
+
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .contact-info {
+                text-align: left;
+                margin-top: 20px;
+            }
+
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .timeline-header {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-main">
+                <h1>ดร. วนารัตน์ จุฬพันธ์ทอง</h1>
+                <h2>อาจารย์และนักวิจัย | วิศวกรรมคอมพิวเตอร์และนวัตกรรมดิจิทัล</h2>
+            </div>
+            <div class="contact-info">
+                <p>ผู้อำนวยการสถาบันเทคโนโลยีดิจิทัล (IDT)</p>
+                <p>มหาวิทยาลัยราชภัฏพิบูลสงคราม</p>
+            </div>
+        </header>
+
+        <section>
+            <p class="summary-text">
+                ผู้เชี่ยวชาญด้านวิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์ ผู้นำองค์ความรู้ด้าน Time Series Forecasting และเทคโนโลยี Ontology เพื่อพยากรณ์โรคระบาดและพัฒนาระบบแนะนำสำหรับการท่องเที่ยว มุ่งเน้นการบูรณาการเทคโนโลยีขั้นสูงเพื่อตอบโจทย์ความท้าทายระดับท้องถิ่นและระดับชาติ พร้อมความเชี่ยวชาญด้านความปลอดภัยไซเบอร์
+            </p>
+        </section>
+
+        <section>
+            <h3>ความเชี่ยวชาญหลัก</h3>
+            <div class="tags">
+                <span class="tag">Semantic AI & Ontology</span>
+                <span class="tag">Time Series Forecasting (ARIMAS/ARIMAXS)</span>
+                <span class="tag">Cybersecurity (CEH, CC, CISSP)</span>
+                <span class="tag">Recommender Systems</span>
+                <span class="tag">Post-Quantum Cryptography</span>
+                <span class="tag">Data Analytics</span>
+                <span class="tag">Generative AI</span>
+            </div>
+        </section>
+
+        <section>
+            <h3>ประวัติการศึกษา</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ระดับการศึกษา</th>
+                        <th>คุณวุฒิ</th>
+                        <th>สถาบันการศึกษา</th>
+                        <th>ปีที่สำเร็จ (พ.ศ.)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ปริญญาเอก</td>
+                        <td>ปร.ด. (วิศวกรรมคอมพิวเตอร์)</td>
+                        <td>มหาวิทยาลัยนเรศวร</td>
+                        <td>2563</td>
+                    </tr>
+                    <tr>
+                        <td>ปริญญาโท</td>
+                        <td>วท.ม. (เทคโนโลยีสารสนเทศ)</td>
+                        <td>มหาวิทยาลัยนเรศวร</td>
+                        <td>2558</td>
+                    </tr>
+                    <tr>
+                        <td>ปริญญาตรี</td>
+                        <td>วศ.บ. (วิศวกรรมคอมพิวเตอร์)</td>
+                        <td>มหาวิทยาลัยนเรศวร</td>
+                        <td>2553</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h3>ผลงานวิจัยและการพัฒนาที่โดดเด่น</h3>
+            <div class="grid-2">
+                <div class="card">
+                    <h4>นวัตกรรมพยากรณ์โรคระบาด</h4>
+                    <p>พัฒนาโมเดล ARIMAXS ผสาน Time Series กับข้อมูลเชิงความหมาย (ออนโทโลยี) เพื่อพยากรณ์โรคไข้เลือดออกและ COVID-19 โดยประมวลผลปัจจัยแวดล้อม เช่น ฝุ่น PM2.5 และการเคลื่อนที่ของประชากร ซึ่งให้ความแม่นยำสูงกว่าสถิติแบบเดิม</p>
+                </div>
+                <div class="card">
+                    <h4>ระบบแนะนำการท่องเที่ยวอัจฉริยะ</h4>
+                    <p>แก้ปัญหา Cold-Start ในระบบแนะนำ ด้วยการวิเคราะห์ข้อมูลความสนใจและประวัติเช็คอินผ่านโซเชียลมีเดีย ได้รับรางวัลผลงานประดิษฐ์คิดค้นจาก วช. ปี 2559</p>
+                </div>
+                <div class="card">
+                    <h4>วิทยาการรหัสลับเชิงควอนตัม</h4>
+                    <p>ปรับปรุงระบบรหัสลับ McEliece ด้วย Gaussian Integers เพิ่มความทนทานต่อต้านการโจมตีจากคอมพิวเตอร์ควอนตัม เพื่อยกระดับความปลอดภัยข้อมูลอิเล็กทรอนิกส์</p>
+                </div>
+                <div class="card">
+                    <h4>การพัฒนาชุมชนดิจิทัล "เที่ยวชุมชน"</h4>
+                    <p>หัวหน้าโครงการยกระดับการท่องเที่ยวด้วยเทคโนโลยีออนโทโลยีวัฒนธรรมไทย ณ บ้านทุ่งหลวง สุโขทัย เปลี่ยนเศรษฐกิจฐานรากตอบโจทย์ยุคศตวรรษที่ 21</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>นวัตกรรมทรัพย์สินทางปัญญา</h3>
+            <div class="exp-item">
+                <div class="timeline-header">
+                    <div class="timeline-title">แอปพลิเคชัน Prompt GO (พร้อมโก) & LoyDi (ลอยดี)</div>
+                </div>
+                <div class="timeline-desc">
+                    <strong>Prompt GO:</strong> ลิขสิทธิ์ระบบสนับสนุนรถเมล์ไฟฟ้าอัจฉริยะ วางแผนการเดินทางลดใช้พลังงาน <br>
+                    <strong>LoyDi:</strong> แพลตฟอร์มลอยกระทงดิจิทัล ลดขยะและรักษาสิ่งแวดล้อม
+                </div>
+            </div>
+        </section>
+
+    </div>
+</body>
+</html>
